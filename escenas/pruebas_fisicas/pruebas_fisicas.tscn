@@ -1,0 +1,32 @@
+[gd_scene load_steps=4 format=3 uid="uid://dyoggyf2fd0lj"]
+
+[ext_resource type="Texture2D" uid="uid://ckeqqn5v2cok2" path="res://icon.svg" id="1_huala"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_huala"]
+size = Vector2(128, 128)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_s6gjm"]
+size = Vector2(129, 128)
+
+[node name="PruebasFisicas" type="Node2D"]
+
+[node name="RigidBody2D" type="RigidBody2D" parent="."]
+
+[node name="Sprite2D" type="Sprite2D" parent="RigidBody2D"]
+texture = ExtResource("1_huala")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="RigidBody2D"]
+shape = SubResource("RectangleShape2D_huala")
+
+[node name="Camera2D" type="Camera2D" parent="."]
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+
+[node name="Sprite2D" type="Sprite2D" parent="StaticBody2D"]
+modulate = Color(1, 0.38119814, 0.83231115, 1)
+position = Vector2(0, 187)
+texture = ExtResource("1_huala")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(0.5, 187)
+shape = SubResource("RectangleShape2D_s6gjm")

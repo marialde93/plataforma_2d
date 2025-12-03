@@ -1,0 +1,25 @@
+# --- Godot ---
+.godot/
+.import/
+
+# --- Builds ---
+builds/
+
+# --- Export presets (puede contener claves) ---
+export_presets.cfg
+
+# --- Sistema operativo ---
+.DS_Store
+Thumbs.db
+
+# --- IDEs ---
+.vscode/
+.idea/
+
+# --- Node / otros ---
+node_modules/
+dist/
+
+# --- Metadata de Godot ---
+*.import
+*.translation
